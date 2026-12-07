@@ -2,8 +2,7 @@ name: Upstream iOS compatibility
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '19 4 * * 1,4'
+  # Scheduled checks paused: upstream fetch requires authentication.
 
 permissions:
   contents: read
