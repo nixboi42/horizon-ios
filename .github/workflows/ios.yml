@@ -1,10 +1,8 @@
 name: iOS release checks
 
 on:
-  pull_request:
-  push:
-    branches: [main]
   workflow_dispatch:
+  # Automatic triggers disabled pending upstream access.
 
 permissions:
   contents: read
@@ -15,6 +13,7 @@ concurrency:
 
 jobs:
   archive:
+    if: ${{ false }} # Disabled pending upstream access.
     runs-on: macos-26
     timeout-minutes: 90
     env:
